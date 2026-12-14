@@ -1,5 +1,7 @@
 # One Idea, One Token
 
+![A proof becomes a single gold token, which joins other tokens to form a higher-level proof.](assets/one-idea-one-token.png)
+
 When a mathematician says “by the Pythagorean theorem,” they skip an entire proof. The other person already knows what to do next.
 
 I think compression lies at the heart of intelligence. When you find a single rule that explains a thousand observations and predicts the next one, you’ve understood something.
